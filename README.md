@@ -71,13 +71,16 @@
 
 ### 📊 GitHub Analytics
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Hassanbutt1103&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0A0F14&title_color=C6601F&icon_color=7FB3BB&text_color=EADCC8"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hassanbutt1103&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0A0F14&title_color=C6601F&text_color=EADCC8"/>
-</div>
+### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hassanbutt1103&theme=tokyonight&hide_border=true&background=0A0F14&stroke=2E6F73&ring=C6601F&fire=C6601F&currStreakLabel=7FB3BB" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hassanbutt1103&bg_color=0A0F14&color=EADCC8&line=C6601F&point=7FB3BB&area=true&hide_border=true" alt="Activity Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Hassanbutt1103&label=Profile%20Views&color=C6601F&style=flat-square" alt="Profile Views" />
 </div>
 
 ---
