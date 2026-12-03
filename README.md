@@ -20,7 +20,7 @@
   <a href="https://nazdeekfood.com" target="_blank">
     <img src="https://img.shields.io/badge/Nazdeek_Food-2E6F73?style=for-the-badge&logo=googleplay&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/<YOUR_LINKEDIN>" target="_blank">
+  <a href="https://www.linkedin.com/in/hassan-butt-dev-a4a821241/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
